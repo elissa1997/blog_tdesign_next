@@ -1,10 +1,9 @@
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 import router from '@/router/index.js'
+import 'tdesign-vue-next/es/style/index.css'
 import '@/assets/style/index.scss'
 import App from './App.vue'
-
-import '@/assets/style/index.scss'
 
 const app = createApp(App)
 
